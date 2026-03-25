@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lista de tarefas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+    
+</head>
+<body>
+    <header class="task-form-header">
+    <h1>Gerenciador de tarefas</h1>
+    <p>Organize suas tarefas diarias de forma eficiente !</p>
+   </header>
+   <main class="task-form-body">
+   <h1>LISTAS DE TAREFAS</h1>
+   <!-- Barra de progresso -->
+    <div class="progress-container">
+    <div class="progress-bar" style="width: 0%; background-color: rgb(244, 67, 54);">0%</div>
+    </div>
+    <form id="task-form">
+        <input type="text" id="task-input" placeholder="Digite uma nova Tarefa" required>
+        <button type="submit">Adcionar Tarefas</button>
+    </form>
+    <ul id="task-list" class="ui-sortable"></ul>
+   </main>
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+    <script src="./main.js"></script>
+   <footer>
+    <p>Desenvolvimento Como Atividade do Curso de Programação FULL Stack Python da EBAC</p>
+    <P>Desenvolvedor: Matheus Zacarias </P>
+    <p>& 2026</p>
+   </footer>
+</body>
+</html>
